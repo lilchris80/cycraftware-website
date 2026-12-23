@@ -5,6 +5,9 @@ deployment:
     - /bin/cp index.html $DEPLOYPATH
     - /bin/cp styles.css $DEPLOYPATH
     - /bin/cp custom-software.html $DEPLOYPATH
+    - /bin/cp crafthours.html $DEPLOYPATH
+    - /bin/cp crafthours.css $DEPLOYPATH
+    - /bin/cp crafthours.js $DEPLOYPATH
     - /bin/cp privacy.html $DEPLOYPATH
     - /bin/cp cycraftware-logo-reversed.png $DEPLOYPATH
     - /bin/cp cycraftware-logo-transparent.png $DEPLOYPATH
