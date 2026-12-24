@@ -9,6 +9,7 @@ deployment:
     - /bin/cp craftjobs.html $DEPLOYPATH
     - /bin/cp crafthours.css $DEPLOYPATH
     - /bin/cp crafthours.js $DEPLOYPATH
+    - /bin/cp lang.js $DEPLOYPATH
     - /bin/cp privacy.html $DEPLOYPATH
     - /bin/cp crafthours-privacy.html $DEPLOYPATH
     - /bin/cp crafthours-data.html $DEPLOYPATH
