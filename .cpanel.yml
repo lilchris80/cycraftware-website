@@ -9,6 +9,9 @@ deployment:
     - /bin/cp crafthours.css $DEPLOYPATH
     - /bin/cp crafthours.js $DEPLOYPATH
     - /bin/cp privacy.html $DEPLOYPATH
+    - /bin/cp crafthours-privacy.html $DEPLOYPATH
+    - /bin/cp crafthours-data.html $DEPLOYPATH
+    - /bin/cp crafthours-terms.html $DEPLOYPATH
     - /bin/cp cycraftware-logo-reversed.png $DEPLOYPATH
     - /bin/cp cycraftware-logo-transparent.png $DEPLOYPATH
     - /bin/rm -f ${DEPLOYPATH}clearinvoice.html ${DEPLOYPATH}terms.html
