@@ -4,7 +4,6 @@ deployment:
     - export DEPLOYPATH=/home/cycruqqi/public_html/
     - /bin/cp index.html $DEPLOYPATH
     - /bin/cp styles.css $DEPLOYPATH
-    - /bin/cp custom-software.html $DEPLOYPATH
     - /bin/cp crafthours.html $DEPLOYPATH
     - /bin/cp craftjobs.html $DEPLOYPATH
     - /bin/cp crafthours.css $DEPLOYPATH
@@ -16,4 +15,4 @@ deployment:
     - /bin/cp crafthours-terms.html $DEPLOYPATH
     - /bin/cp cycraftware-logo-reversed.png $DEPLOYPATH
     - /bin/cp cycraftware-logo-transparent.png $DEPLOYPATH
-    - /bin/rm -f ${DEPLOYPATH}clearinvoice.html ${DEPLOYPATH}terms.html
+    - /bin/rm -f ${DEPLOYPATH}clearinvoice.html ${DEPLOYPATH}terms.html ${DEPLOYPATH}custom-software.html
