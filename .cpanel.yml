@@ -6,6 +6,7 @@ deployment:
     - /bin/cp styles.css $DEPLOYPATH
     - /bin/cp crafthours.html $DEPLOYPATH
     - /bin/cp craftjobs.html $DEPLOYPATH
+    - /bin/cp custom-software.html $DEPLOYPATH
     - /bin/cp crafthours.css $DEPLOYPATH
     - /bin/cp crafthours.js $DEPLOYPATH
     - /bin/cp lang.js $DEPLOYPATH
@@ -15,4 +16,4 @@ deployment:
     - /bin/cp crafthours-terms.html $DEPLOYPATH
     - /bin/cp cycraftware-logo-reversed.png $DEPLOYPATH
     - /bin/cp cycraftware-logo-transparent.png $DEPLOYPATH
-    - /bin/rm -f ${DEPLOYPATH}clearinvoice.html ${DEPLOYPATH}terms.html ${DEPLOYPATH}custom-software.html
+    - /bin/rm -f ${DEPLOYPATH}clearinvoice.html ${DEPLOYPATH}terms.html
